@@ -14,8 +14,8 @@ const FilterBar = ({ filters, types, onFilterChange, onClearFilters }) => {
   return (
     <div className="filter-bar">
       <div className="filter-section">
-        <label htmlFor="name-filter" className="filter-label">
-          Search by Name:
+        <label htmlFor="name-filter" className="filter-label" style={{ color: 'red' }}>
+          Search by Pokemon Name:
         </label>
         <input
           id="name-filter"
