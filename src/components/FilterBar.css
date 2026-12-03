@@ -23,6 +23,10 @@
   font-size: 0.9rem;
 }
 
+.filter-label--name {
+  color: #d32f2f;
+}
+
 .filter-input,
 .filter-select {
   padding: 0.8rem;
